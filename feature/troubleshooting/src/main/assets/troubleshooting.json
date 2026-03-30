@@ -1,0 +1,402 @@
+[
+  {
+    "category": "Connectivity Problems",
+    "question": "Why can't I connect to WiFi?",
+    "answer": "Check if WiFi is enabled on your device. Try toggling Airplane mode on and off. If that fails, restart your router and your device."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "Device says 'Connected, no internet'?",
+    "answer": "Your device is talking to the router, but the router cannot reach the internet. Try restarting your modem and router."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "My phone connects but my laptop doesn't?",
+    "answer": "The laptop's network adapter might need driver updates or to be reset in your network settings."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "Can't connect after changing to a new router?",
+    "answer": "Your device might be remembering old security settings. 'Forget' the old network name in settings and reconnect using the new credentials."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "What does 'IP configuration failure' mean?",
+    "answer": "Your device failed to get a valid IP address from the router. Restart both the router and the device to clear the IP table."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "Why does my connection drop periodically?",
+    "answer": "Check your device's power settings. Battery optimization modes often put the wireless adapter to sleep to save power."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "Can't connect to a public WiFi login page?",
+    "answer": "Open your browser and navigate to an unencrypted site. This forces the router's captive portal captive login page to appear."
+  },
+  {
+    "category": "Connectivity Problems",
+    "question": "What is a 'Network access denied' message?",
+    "answer": "Your device's MAC address might be specifically blocked by MAC filtering inside the router's admin settings."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Why is WiFi slow even with full signal?",
+    "answer": "Slow WiFi with strong signal is usually caused by network congestion or router limitations. Try switching to 5GHz band, restarting the router, or upgrading to a newer router."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Downloads are slow but web browsing is fine?",
+    "answer": "Your internet service provider might be throttling large downloads, or the specific server you are downloading from is overwhelmed."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Speed test results are much lower than my plan?",
+    "answer": "You may be testing on the 2.4GHz band which has extreme physical limits. Test via a wired ethernet connection to isolate WiFi issues."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Why is only one single device slow?",
+    "answer": "That specific device may have large background software updates running, or it possesses an older, severely outdated wireless antenna."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Does a VPN slow down my WiFi?",
+    "answer": "Yes, routing your traffic through a VPN adds encryption processing time and geographical overhead. Disconnect the VPN to verify your raw speeds."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Videos buffer heavily early in the evening?",
+    "answer": "Peak usage hours cause ISP-level neighborhood congestion limits. Nothing is actually wrong with your local home WiFi network."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "My speed drops when multiple people use it?",
+    "answer": "Your router may lack simultaneous bandwidth management (MU-MIMO). You likely need to upgrade to a router capable of handling dense traffic."
+  },
+  {
+    "category": "Slow Internet Speed",
+    "question": "Why is upload speed much slower than download?",
+    "answer": "Most residential connections are asymmetrical by design. This is entirely normal unless you subscribe to a specialized symmetrical fiber optic plan."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "WiFi disconnects randomly throughout the whole day?",
+    "answer": "The router may be overheating or running severely outdated firmware. Update the router firmware and ensure it has proper physical ventilation."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "Disconnects only when I lock my phone screen?",
+    "answer": "Aggressive phone power-saving settings are disabling the WiFi radio to preserve battery. Check your system battery optimization settings."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "Disconnects only when I walk into certain rooms?",
+    "answer": "You are hitting the physical edge of the router's range. Watch your signal bars drop before it disconnects to confirm dead zones."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "The router physically reboots itself constantly?",
+    "answer": "The power adapter wall plug may be faulty, or the router itself is experiencing hardware failure due to overheating circuits."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "Laptop drops WiFi instantly when physically moved?",
+    "answer": "Loose internal antenna cables inside the laptop chassis are separating. Try securing the laptop still or using an external USB wireless adapter."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "Video calls and voice chats drop frequently?",
+    "answer": "Video streaming requires highly stable latency. Interference from nearby appliances or neighbors' networks is causing packet loss."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "Smart home IoT devices disconnect often?",
+    "answer": "Smart devices require dedicated 2.4GHz stability. Ensure your router isn't aggressively trying to steer them onto the incompatible 5GHz frequency."
+  },
+  {
+    "category": "Frequent Disconnections",
+    "question": "Disconnects immediately when another specific computer turns on?",
+    "answer": "That computer is likely attempting to use an identical static IP address as another device. Set all computer IP settings to automatic (DHCP)."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Why do I only get one bar sitting near the router?",
+    "answer": "The router's external antennas might be physically loose, misconfigured, or the hardware radio chip is failing permanently."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Why is the signal so weak upstairs?",
+    "answer": "Thick ceilings contain densely packed plumbing pipes and wiring grids that fiercely block RF signals. Consider installing a mesh node on the upper floor."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Signal fluctuates wildly without moving my device?",
+    "answer": "You are experiencing heavy invisible wireless interference from neighbors or shifting physical objects like heavy metal doors opening and closing."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Why does the 5GHz band have a weaker signal than 2.4GHz?",
+    "answer": "This is normal physics. The 5GHz frequency allows extremely fast data speeds but physically cannot penetrate solid walls as easily as 2.4GHz."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Only my tablet consistently shows a weak signal?",
+    "answer": "The tablet's internal antenna is much smaller or damaged. Try removing any thick metallic or magnetic protective cases you might be using."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Does placing the router behind the TV weaken it?",
+    "answer": "Yes, tremendously. Televisions act as massive dense metal shields. Always place routers in high, open lines of sight."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Why is the WiFi signal completely gone in my backyard?",
+    "answer": "Exterior home walls are often thick brick, stone, or contain dense insulation. You will need to install a weatherproof outdoor access point."
+  },
+  {
+    "category": "Weak Signal",
+    "question": "Will physically changing the router's external antenna angles help?",
+    "answer": "Yes. Pointing one antenna perfectly vertically and another perfectly horizontally creates optimal spatial diversity for the signals jumping to devices."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Why does it say 'Incorrect Password' when I know it is right?",
+    "answer": "Passwords are strictly case-sensitive. Ensure Caps Lock is off on your phone and that no invisible spaces were accidentally auto-completed."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Stuck in an 'Authentication Error' infinite loop on Android?",
+    "answer": "Go into your WiFi settings, 'forget' the network, and attempt to reconnect. If it persists, restart the Android device completely."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Cannot connect to a brand new WPA3 secure network?",
+    "answer": "Your older laptop or phone hardware cannot cryptographically support WPA3 hashes. Switch your router down to 'WPA2/WPA3 Mixed mode'."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "An 'Action Required' network notification will not go away?",
+    "answer": "This indicates a public captive portal where you haven't agreed to the rules. Click the notification to open the agreement webpage."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Cannot connect to a completely hidden WiFi network?",
+    "answer": "You must type the network SSID exactly right, precisely matching all spaces and capitalization. Hidden networks offer zero real encryption security."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Brand new smart light bulb will not accept the WiFi password?",
+    "answer": "Many smart home devices strictly only support WPA2-Personal security. Ensure your router isn't strictly forcing modern WPA3 encryption."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Enterprise work WiFi network fails to continuously authenticate?",
+    "answer": "You may need to verify and accept the organization's server certificate pop-up, or ensure you are actively entering a domain username."
+  },
+  {
+    "category": "Authentication Errors",
+    "question": "Getting 'Invalid credentials' after I changed the router password?",
+    "answer": "Your devices stubbornly remember the old saved password. You must manually 'forget' the WiFi network on all devices to be prompted for the new password."
+  },
+  {
+    "category": "Router Problems",
+    "question": "Every single light on my router is blinking rapidly together?",
+    "answer": "The router is likely midway through installing a critical firmware update. Absolutely do not unplug it. Wait 10 entirely uninterrupted minutes."
+  },
+  {
+    "category": "Router Problems",
+    "question": "My internet router is physically hot to the touch?",
+    "answer": "Routers naturally generate ambient heat, but burning hot plastic means failing hardware. Ensure it is not enclosed in a small, unventilated cabinet or drawer."
+  },
+  {
+    "category": "Router Problems",
+    "question": "Why do I need to hard restart my router every week?",
+    "answer": "Cheaper entry-level routers suffer from software memory leaks over time. Restarting the unit temporarily clears out the bloated system RAM."
+  },
+  {
+    "category": "Router Problems",
+    "question": "The 'Internet' or 'WAN' light on the physical box is solid red?",
+    "answer": "Your home's router cannot reach the internet provider's servers outside. The issue is likely a fiber cut, the modem, or the line leading outside your home."
+  },
+  {
+    "category": "Router Problems",
+    "question": "Cannot successfully access the router administration configuration page?",
+    "answer": "Ensure you are actively connected to that exact router's WiFi, and type its default IP exactly into your URL bar, usually 192.168.1.1 or 10.0.0.1."
+  },
+  {
+    "category": "Router Problems",
+    "question": "Router keeps spontaneously resetting itself to factory defaults?",
+    "answer": "The internal flash memory chip saving your settings is permanently failing, or the tiny physical reset button on the back is wedged stuck."
+  },
+  {
+    "category": "Router Problems",
+    "question": "Does my internet provider's combination router limit my speeds?",
+    "answer": "ISP-provided modem-router combos are notoriously outdated and use cheap antennas. Buying your own premium router significantly improves range and speeds."
+  },
+  {
+    "category": "Router Problems",
+    "question": "There are no lights whatsoever illuminating on the router?",
+    "answer": "Test the wall power outlet with a lamp, inspect the power cable for animal bites, and ensure the physical power switch button on the back is pressed down in the 'On' position."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Getting a 'DNS server not responding' error across all apps?",
+    "answer": "Your ISP's default domain name server is down. Change your device or router network DNS to a reliable public one like Google (8.8.8.8) or Cloudflare (1.1.1.1)."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Websites load incredibly fast but as strange plain text with no pictures?",
+    "answer": "This is a partial DNS failure actively preventing image CDN servers from resolving. Try clearing and flushing your device DNS cache."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Can successfully access direct IP addresses but not website word URLs?",
+    "answer": "This is a classic and definitive DNS failure. Reboot the router primarily to completely refresh your DHCP configuration assignments."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Is changing to a custom public DNS actually faster?",
+    "answer": "Usually yes. Massive Cloudflare or Google DNS nodes are likely geographically closer and computationally faster than your regional ISP's default servers."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Cannot securely resolve any local network computer names like 'MyNAS'?",
+    "answer": "Windows firewall rules often block local DNS polling. Ensure your computer's active network profile is set to 'Private' rather than strictly 'Public'."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Seeing 'Probe finished no internet' strictly in Google Chrome?",
+    "answer": "This is Chrome's specific local DNS probe failure notification. Firmly clear your entire browser cache history and restart your wireless network adapter."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "My smart TV is aggressively displaying a DNS connection error code?",
+    "answer": "Go into the TV's network menu, manually configure a static connection, and explicitly input 8.8.8.8 as the Primary DNS server."
+  },
+  {
+    "category": "DNS Problems",
+    "question": "Does flushing DNS on my PC actually help connection download speeds?",
+    "answer": "It heavily helps resolve stale localized routing to moved website servers, but it doesn't increase your raw fiber bandwidth downloading speed whatsoever."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "My brand new laptop refuses to see the new 6GHz network name?",
+    "answer": "Your laptop hardware must include a highly specific WiFi 6E or WiFi 7 internal network card physically to digitally see the ultra-wide 6GHz airwaves."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "Smart kitchen plug cannot find my router's WiFi at all?",
+    "answer": "Smart plugs exclusively only use the long-range 2.4GHz bands. Temporarily completely disable the 5GHz broadcast on your router just to initially configure it."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "The PlayStation console downloads extremely slowly on wireless?",
+    "answer": "Gaming console internal tiny WiFi chips are mathematically notorious for horrific throughput. You must connect via a wired ethernet cable for downloading large games."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "Nintendo Switch multiplayer explicitly blocks connection with a NAT Type D warning?",
+    "answer": "This completely prevents peer-to-peer multiplayer matching. You absolutely need to enable UPnP protocols entirely on your router or place the Switch IP in the DMZ."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "Older legacy printer simply won't connect to my new expensive mesh router?",
+    "answer": "Mesh routers seamlessly combine 2.4GHz and 5GHz into one confusing name. The printer is digitally confused. Enable a segmented 'guest network' strictly locked to 2.4GHz just for the printer."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "Can my very old phone successfully connect to a WiFi 6 router broadcast?",
+    "answer": "Yes, nearly all WiFi 6 routers are intentionally heavily backwards compatible by design, but your old phone will stubbornly only run at its maximum older hardware speeds."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "Seeing a 'Network frequency standard strictly unsupported' error message?",
+    "answer": "The router administrator might have incorrectly set the operational broadcast mode to 'AX Only'. Adjust it to 'Mixed AC/N/AX' to support communication with older smartphone devices."
+  },
+  {
+    "category": "Device Compatibility Problems",
+    "question": "Apple devices constantly drop my home WiFi while Androids hold perfectly steady?",
+    "answer": "Apple devices are highly aggressive about dropping networks prioritizing cellular data dynamically if connection dips. Disable the 'Private Wi-Fi Address' randomization feature for your specific home network."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Does standard Bluetooth connectivity interfere intensely with my WiFi?",
+    "answer": "Yes, Bluetooth inherently shares the exact same crammed 2.4GHz spectrum as older WiFi. Exceptionally heavy Bluetooth streams can actively fragment and slow down 2.4GHz WiFi packets."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Why does my WiFi drop offline immediately when I heat food in the kitchen?",
+    "answer": "Microwaves cause massive invisible but highly destructive 2.4GHz radiation interference waves. Move the router physically away from the kitchen appliances or switch to the immune 5GHz band."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Do my close apartment neighbors' networks cause intense video game lag?",
+    "answer": "Yes. If all your neighbors are broadcasting on default Channel 6, packet waves aggressively collide. Change your router's 2.4GHz channel to non-overlapping spectrums 1 or 11."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Will an analog security baby monitor disrupt my 4K video stream?",
+    "answer": "Old continuous analog baby monitors constantly utterly destroy weak 2.4GHz signals within a 50-foot radius. Upgrade to a modern encrypted digital WiFi monitor instead to preserve home bandwidth."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Do large decorative home mirrors block WiFi transmissions?",
+    "answer": "Yes, mirrors contain highly reflective thick metallic foil backing behind the glass which actively bounces and utterly redirects/blocks fragile RF signal waves."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Does plugging in an external USB 3.0 hard drive interfere with my WiFi?",
+    "answer": "Surprisingly yes. Poorly shielded generic USB 3.0 cables aggressively leak broadband noise strictly inside the 2.4GHz band spectrum. Move active USB drives physically as far away from the router housing as possible."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "Cordless landline home phones constantly drop my internet abruptly?",
+    "answer": "Older legacy 2.4GHz wireless handset cordless phones are major indiscriminate network offenders wiping out local transmissions. Upgrade your landline phone exclusively to modern DECT 6.0 frequencies."
+  },
+  {
+    "category": "Interference Problems",
+    "question": "How do I actively check my home airspace for invisible interference?",
+    "answer": "Use a specialized 'WiFi Analyzer' app on an Android phone to visually see neighboring electromagnetic network channels flooding around you, and intelligently pick the most completely empty broadcast channel available."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Realistically, how physically far does home WiFi reliably reach?",
+    "answer": "Typically only 150 feet indoors over 2.4GHz walls, and rapidly degrades under 50 feet strictly for wider 5GHz, depending strongly on internal home wall construction."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Will a cheap plug-in 'WiFi extender' properly double my internet speed?",
+    "answer": "Absolutely not. Standard extenders actually mathematically halve your total bandwidth because they repetitively must talk dynamically to the router and your device simultaneously over the same radio."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Should I purchase an elaborate mesh system or simply another extender?",
+    "answer": "Mesh network systems are structurally far superior for expanding whole-home range seamlessly as they use heavily dedicated secondary backhaul channels just to prevent massive network speed loss."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Does the specific router external antenna direction actively matter?",
+    "answer": "Yes. Standard omni-directional antennas always broadcast their signals outwards strictly horizontally like a massive donut shape. Angle them straight up vertically for optimal lateral coverage across single floors."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Which basic home construction material blocks WiFi throughput the absolute most?",
+    "answer": "Dense poured concrete layers, solid interior brick, metal framing, and large water-filled physical objects like giant room aquariums aggressively block wireless connectivity signals completely."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Will placing aluminum tin foil directly behind antennas visibly boost my range?",
+    "answer": "It successfully creates an arguably crude but highly directional parabolic reflector attempting to concentrate the beam. It works slightly, but logically buying a dedicated upgraded directional antenna is much better."
+  },
+  {
+    "category": "Range Problems",
+    "question": "Why does range drop so significantly on 5GHz versus the older 2.4GHz network?",
+    "answer": "This is immutable physics. Exceptionally higher frequency 5GHz radio waves technically bounce faster but absolutely cannot physically vibrate clearly through solid objects as well as significantly lower frequency ranges can."
+  },
+  {
+    "category": "Range Problems",
+    "question": "I live in a very large two-story house, where exactly should the singular router go?",
+    "answer": "Always place the central broadcasting router in the exact physical center of the entire property firmly up on the middle floor structure. Never cruelly lock it downstairs tightly in the concrete basement."
+  }
+]
